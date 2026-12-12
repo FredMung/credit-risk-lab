@@ -1,0 +1,30 @@
+[project]
+name = "credit-risk-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Fred Mung", email = "fmung1@yahoo.com.hk" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "duckdb>=1.4.5",
+    "numpy<2",
+    "pandas>=2.3.3",
+    "polars>=1.36.1",
+    "pyarrow>=21.0.0",
+    "scikit-learn>=1.6.1",
+]
+
+[project.scripts]
+credit-risk-lab = "credit_risk_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "ruff>=0.17.6",
+]
