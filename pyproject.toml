@@ -1,15 +1,15 @@
 [project]
 name = "credit-risk-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "end-to-end application scorecard in Python on public loan data"
 readme = "README.md"
 authors = [
     { name = "Fred Mung", email = "fmung1@yahoo.com.hk" }
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.12"
 dependencies = [
     "duckdb>=1.4.5",
-    "numpy<2",
+    "numpy>=2",
     "pandas>=2.3.3",
     "polars>=1.36.1",
     "pyarrow>=21.0.0",
